@@ -1,0 +1,26 @@
+@import url("style.css");
+
+.grid {
+    display: grid;
+
+    grid-template-columns: 40% 40%;
+
+    justify-content: space-evenly;
+    align-items: center;
+
+    row-gap: 30px;
+    column-gap: 20px;
+}
+
+
+/* IMAGES INSIDE GRID */
+
+.grid img {
+    width: 100%;
+    height: auto;
+
+    display: block;
+
+    border: 1px solid #D1D5DB;
+    border-radius: 16px;
+}
